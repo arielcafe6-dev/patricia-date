@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Patricia Ann ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+overflow:hidden;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ffd6dc,#ff9a9e,#fad0c4);
+position:relative;
+}
+
+/* Floating Hearts */
+.hearts{
+position:fixed;
+width:100%;
+height:100%;
+overflow:hidden;
+pointer-events:none;
+}
+
+.heart{
+position:absolute;
+font-size:20px;
+animation:floatUp linear infinite;
+opacity:.8;
+}
+
+@keyframes floatUp{
+0%{
+transform:translateY(110vh) scale(.5);
+opacity:0;
+}
+15%{
+opacity:1;
+}
+100%{
+transform:translateY(-120vh) scale(1.6);
+opacity:0;
+}
+}
+
+/* Envelope */
+#envelope{
+position:absolute;
+top:-250px;
+width:260px;
+height:170px;
+background:#d90429;
+border-radius:12px;
+cursor:pointer;
+box-shadow:0 20px 45px rgba(0,0,0,.3);
+animation:drop 2.5s ease forwards;
+transition:.4s;
+}
+
+@keyframes drop{
+to{
+top:30%;
+}
+}
+
+#envelope:hover{
+transform:scale(1.05);
+}
+
+#envelope:before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+border-left:130px solid transparent;
+border-right:130px solid transparent;
+border-top:90px solid #ef233c;
+}
+
+#envelope span{
+position:absolute;
+bottom:20px;
+width:100%;
+text-align:center;
+font-size:25px;
+font-weight:bold;
+color:white;
+}
+
+/* Card */
+#card{
+display:none;
+width:92%;
+max-width:430px;
+background:rgba(255,255,255,.95);
+padding:30px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 15px 40px rgba(0,0,0,.25);
+animation:zoom .8s;
+}
+
+@keyframes zoom{
+from{
+opacity:0;
+transform:scale(.3);
+}
+to{
+opacity:1;
+transform:scale(1);
+}
+}
+
+h1{
+font-family:"Dancing Script";
+font-size:50px;
+color:#d90429;
+margin-bottom:15px;
+}
+
+p{
+font-size:17px;
+line-height:1.7;
+margin:12px 0;
+}
+
+.schedule{
+margin:20px 0;
+padding:18px;
+border-radius:18px;
+background:#ffe5ec;
+font-size:18px;
+}
+
+button{
+padding:14px 28px;
+font-size:18px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+margin:12px;
+transition:.3s;
+}
+
+#yes{
+background:#d90429;
+color:white;
+}
+
+#yes:hover{
+transform:scale(1.08);
+}
+
+#no{
+background:#555;
+color:white;
+position:relative;
+}
+
+#message{
+display:none;
+margin-top:25px;
+animation:fade .7s;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+#message h2{
+color:#d90429;
+font-size:35px;
+margin-bottom:10px;
+}
+
+#message h3{
+font-size:32px;
+color:#ff1744;
+margin-top:20px;
+animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+50%{
+transform:scale(1.08);
+}
+}
+
+@media(max-width:600px){
+
+h1{
+font-size:42px;
+}
+
+button{
+width:120px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<div id="envelope">
+<span>💌 Open Me</span>
+</div>
+
+<div id="card">
+
+<h1>Patricia Ann ❤️</h1>
+
+<p>
+Hi Ate Patricia Ann,
+</p>
+
+<p>
+Would you like to go on a special date with me? 🥹❤️
+</p>
+
+<div class="schedule">
+
+📅 <b>July 26, 2026</b>
+
+<br><br>
+
+⛪ Church Date
+
+<br>
+
+⬇
+
+<br>
+
+🎬 Movie Date
+
+</div>
+
+<p>
+Let's spend a wonderful day together,
+pray together,
+watch a movie,
+and make beautiful memories. ❤️
+</p>
+
+<div>
+
+<button id="yes">YES ❤️</button>
+
+<button id="no">NO 🙈</button>
+
+</div>
+
+<div id="message">
+
+<h2>She Said YES! ❤️</h2>
+
+<p>
+Thank you for making me the happiest person today. 🥹
+</p>
+
+<p>
+I'm already excited to spend the day with you.
+</p>
+
+<h3>🌹 See You Tomorrow! ❤️</h3>
+
+<p>
+
+⛪ Church Date
+
+<br>
+
+⬇
+
+<br>
+
+🎬 Movie Date
+
+</p>
+
+<p>
+📅 July 26, 2026
+</p>
+
+<p style="color:#777;font-size:14px;">
+I can't wait to see your beautiful smile. ❤️
+</p>
+
+</div>
+
+</div>
+
+<!-- Optional Background Music -->
+<!--
+<audio autoplay loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+-->
+
+<script>
+
+const envelope=document.getElementById("envelope");
+const card=document.getElementById("card");
+const hearts=document.getElementById("hearts");
+
+envelope.onclick=()=>{
+
+envelope.style.transform="scale(0)";
+setTimeout(()=>{
+envelope.style.display="none";
+card.style.display="block";
+},400);
+
+}
+
+// Floating Hearts
+setInterval(()=>{
+
+const h=document.createElement("div");
+
+h.className="heart";
+
+const emoji=["❤️","💕","💖","💗","🌹","✨"];
+
+h.innerHTML=emoji[Math.floor(Math.random()*emoji.length)];
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.fontSize=(Math.random()*20+18)+"px";
+
+h.style.animationDuration=(Math.random()*5+5)+"s";
+
+hearts.appendChild(h);
+
+setTimeout(()=>{
+
+h.remove();
+
+},9000);
+
+},400);
+
+// Runaway NO Button
+
+const no=document.getElementById("no");
+
+function moveButton(){
+
+const x=Math.random()*(window.innerWidth-140);
+
+const y=Math.random()*(window.innerHeight-80);
+
+no.style.position="fixed";
+no.style.left=x+"px";
+no.style.top=y+"px";
+
+}
+
+no.addEventListener("mouseover",moveButton);
+no.addEventListener("touchstart",moveButton);
+
+// YES Button
+
+document.getElementById("yes").onclick=()=>{
+
+document.getElementById("message").style.display="block";
+
+for(let i=0;i<180;i++){
+
+let c=document.createElement("div");
+
+c.className="heart";
+
+c.innerHTML=["❤️","💕","💖","✨","🌹"][Math.floor(Math.random()*5)];
+
+c.style.left=Math.random()*100+"vw";
+
+c.style.fontSize=(Math.random()*25+18)+"px";
+
+c.style.animationDuration=(Math.random()*4+3)+"s";
+
+hearts.appendChild(c);
+
+setTimeout(()=>{
+
+c.remove();
+
+},8000);
+
+}
+
+window.scrollTo({
+top:document.body.scrollHeight,
+behavior:"smooth"
+});
+
+}
+
+</script>
+
+</body>
+</html>
